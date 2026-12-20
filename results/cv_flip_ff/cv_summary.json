@@ -1,0 +1,75 @@
+{
+  "run": "cv_flip_ff",
+  "group": "video",
+  "global_groups": false,
+  "folds": 5,
+  "norm": "none",
+  "flip": true,
+  "epochs": 30,
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_files": 173,
+  "last_acc_mean": 0.9775764234392865,
+  "last_acc_std": 0.022633247011565383,
+  "best_acc_mean": 0.9959823674885631,
+  "best_acc_std": 0.004556575672739649,
+  "pooled_acc_last": 0.9726375451969119,
+  "pooled_acc_best": 0.9949184012508551,
+  "per_class_recall": {
+    "bridge": 0.9959636730575177,
+    "catcow": 0.9571240105540897,
+    "child": 0.9054441260744985,
+    "forward_fold": 0.999000999000999,
+    "mountain": 0.853515625,
+    "savasana": 0.9903194578896418,
+    "sphinx": 0.9897285399853265,
+    "tree": 0.9897260273972602,
+    "triangle": 0.9978517722878625,
+    "warrior2": 0.9989615784008308
+  },
+  "top_confusions": [
+    {
+      "count": 73,
+      "true": "mountain",
+      "pred": "tree"
+    },
+    {
+      "count": 58,
+      "true": "catcow",
+      "pred": "child"
+    },
+    {
+      "count": 52,
+      "true": "child",
+      "pred": "sphinx"
+    },
+    {
+      "count": 25,
+      "true": "child",
+      "pred": "forward_fold"
+    },
+    {
+      "count": 17,
+      "true": "child",
+      "pred": "catcow"
+    },
+    {
+      "count": 10,
+      "true": "savasana",
+      "pred": "sphinx"
+    },
+    {
+      "count": 9,
+      "true": "tree",
+      "pred": "mountain"
+    },
+    {
+      "count": 9,
+      "true": "sphinx",
+      "pred": "forward_fold"
+    }
+  ],
+  "files_below_half": 3
+}

@@ -1,0 +1,174 @@
+fold,cls,file,n_seq,acc,pred_major,view,note
+1,mountain,Km-vkKWmb9Y_146.npz,42,0.0,tree,front,
+0,savasana,5O6GWCQgGaU_1350.npz,126,0.0,triangle,diag,
+0,child,PJJvxYVnVYU_247.npz,60,0.1,sphinx,side,
+3,mountain,EOPaLeiry14_201.npz,17,0.47058823529411764,tree,front,
+0,catcow,G___lDQX-lE_120.npz,98,0.5612244897959183,catcow,diag,
+0,catcow,9OWFW51Ii6I_286.npz,26,0.5769230769230769,catcow,side,
+0,mountain,TTtFQm-u8y0_372.npz,22,0.6363636363636364,mountain,front,
+0,catcow,9OWFW51Ii6I_108.npz,38,0.6842105263157895,catcow,side,single-person shot only
+2,tree,Km-vkKWmb9Y_9.npz,38,0.7105263157894737,tree,front,
+0,catcow,G___lDQX-lE_62.npz,110,0.7909090909090909,catcow,diag,
+0,child,Hv5dNa_JqFs_697.npz,24,0.7916666666666666,child,diag,outdoor
+4,child,nzaekgKxtMg_20.npz,18,0.8888888888888888,child,side,
+1,sphinx,vwjX_IfdzDM_136.npz,46,0.8913043478260869,sphinx,side,
+4,forward_fold,Hv8Nd1b7sDE_66.npz,30,0.9,forward_fold,diag,boost; TV caption box at bottom
+3,child,vVNhYP29DlU_157.npz,76,0.9078947368421053,child,side,2 persons same pose
+2,savasana,Iia1peCX-Fs_1152.npz,124,0.9193548387096774,savasana,side,backlit
+0,bridge,iUo49fB6BzE_16.npz,71,0.9436619718309859,bridge,diag,far camera; stock-clip compilation
+1,child,5O6GWCQgGaU_262.npz,23,0.9565217391304348,child,diag,12s sheet step
+4,warrior2,RSbMmrHyjDM_29.npz,170,0.9647058823529412,warrior2,front,
+0,bridge,FG-FdqMGaY8_122.npz,66,1.0,bridge,side,
+0,bridge,FG-FdqMGaY8_14.npz,66,1.0,bridge,side,
+0,bridge,FG-FdqMGaY8_70.npz,58,1.0,bridge,side,
+0,bridge,iUo49fB6BzE_64.npz,16,1.0,bridge,side,outdoor beach; different person
+1,bridge,3BWikvkxnrw_100.npz,78,1.0,bridge,side,underwater
+1,bridge,3BWikvkxnrw_20.npz,78,1.0,bridge,side,underwater
+1,bridge,AFtm5M2pzso_100.npz,66,1.0,bridge,side,
+1,bridge,AFtm5M2pzso_64.npz,70,1.0,bridge,side,
+2,bridge,dYniAfvtSgc_80.npz,126,1.0,bridge,diag,
+2,bridge,oHNG3dNcPfQ_640.npz,68,1.0,bridge,diag,
+2,bridge,oHNG3dNcPfQ_855.npz,68,1.0,bridge,diag,
+2,bridge,oHNG3dNcPfQ_900.npz,58,1.0,bridge,diag,
+3,bridge,EZyBkVBUlG4_104.npz,16,1.0,bridge,diag,block under sacrum
+3,bridge,EZyBkVBUlG4_56.npz,16,1.0,bridge,diag,outdoor
+3,bridge,qHR509RA_yQ_258.npz,59,1.0,bridge,diag,glute bridge reps; check speed
+4,bridge,Yt9pHiPShoc_34.npz,11,1.0,bridge,side,
+0,catcow,G___lDQX-lE_12.npz,94,1.0,catcow,side,
+1,catcow,p_2r9fGOAr4_26.npz,26,1.0,catcow,side,arrow overlays
+1,catcow,qhdUMaLVrb0_140.npz,118,1.0,catcow,side,
+1,catcow,qhdUMaLVrb0_240.npz,118,1.0,catcow,side,
+1,catcow,qhdUMaLVrb0_40.npz,118,1.0,catcow,side,
+2,catcow,61KJnVH4kOM_124.npz,90,1.0,catcow,side,
+2,catcow,61KJnVH4kOM_172.npz,114,1.0,catcow,side,
+2,catcow,9T5shxOSpNw_10.npz,40,1.0,catcow,side,
+3,catcow,tG9FDo4D1f0_100.npz,118,1.0,catcow,side,
+3,catcow,tG9FDo4D1f0_200.npz,118,1.0,catcow,side,
+3,catcow,tG9FDo4D1f0_300.npz,118,1.0,catcow,side,
+4,catcow,6OSXknRUE9U_46.npz,86,1.0,catcow,side,
+4,catcow,6OSXknRUE9U_92.npz,86,1.0,catcow,side,
+0,child,PJJvxYVnVYU_151.npz,72,1.0,child,diag,
+0,child,PJJvxYVnVYU_45.npz,204,1.0,child,side,
+0,child,tG9FDo4D1f0_396.npz,146,1.0,child,side,
+1,child,DCzNsC94qMs_15.npz,52,1.0,child,side,
+2,child,OA6l5X9RWMQ_49.npz,72,1.0,child,side,
+2,child,OA6l5X9RWMQ_90.npz,126,1.0,child,side,
+2,child,tqmm_UyovSE_374.npz,62,1.0,child,diag,
+3,child,FQQ3LySROKc_34.npz,42,1.0,child,side,
+4,child,yJnjJr34l8E_420.npz,70,1.0,child,side,
+0,forward_fold,8M2YYKJthd8_104.npz,38,1.0,forward_fold,side,
+0,forward_fold,8M2YYKJthd8_152.npz,62,1.0,forward_fold,side,
+0,forward_fold,IbonbHVbJfo_44.npz,50,1.0,forward_fold,diag,close framing
+0,forward_fold,RS5NBOupvNw_268.npz,46,1.0,forward_fold,side,
+0,forward_fold,RS5NBOupvNw_444.npz,70,1.0,forward_fold,side,
+0,forward_fold,RS5NBOupvNw_500.npz,142,1.0,forward_fold,side,
+1,forward_fold,298tj3pcPF8_68.npz,46,1.0,forward_fold,side,boost
+1,forward_fold,YWZv_7TO5TM_100.npz,8,1.0,forward_fold,diag,boost; outdoor; cut at 1:46 excluded
+1,forward_fold,YWZv_7TO5TM_52.npz,16,1.0,forward_fold,diag,boost; outdoor
+2,forward_fold,T8sgVyF4Ux4_48.npz,16,1.0,forward_fold,side,boost; wide shot only (close-up cuts excluded)
+2,forward_fold,hEX_FZjdbjo_200.npz,50,1.0,forward_fold,side,
+2,forward_fold,hEX_FZjdbjo_250.npz,110,1.0,forward_fold,side,
+3,forward_fold,5pP6SW1S6Fk_126.npz,62,1.0,forward_fold,diag,
+3,forward_fold,5pP6SW1S6Fk_18.npz,26,1.0,forward_fold,diag,
+3,forward_fold,cNOk2svpzfM_120.npz,58,1.0,forward_fold,side,
+3,forward_fold,cNOk2svpzfM_200.npz,58,1.0,forward_fold,side,
+3,forward_fold,cNOk2svpzfM_50.npz,58,1.0,forward_fold,side,
+4,forward_fold,WX_bYQMqdVg_106.npz,16,1.0,forward_fold,side,boost
+4,forward_fold,WX_bYQMqdVg_4.npz,16,1.0,forward_fold,side,boost
+4,forward_fold,WX_bYQMqdVg_82.npz,23,1.0,forward_fold,side,boost; hands on feet - moderate fold
+0,mountain,-og6pkj_7LU_1.npz,38,1.0,mountain,front,
+0,mountain,SzJ6JvWaCoE_159.npz,13,1.0,mountain,front,
+1,mountain,72Vl3ST4Vqs_10.npz,20,1.0,mountain,side,
+1,mountain,Vlw4Clffr0I_426.npz,38,1.0,mountain,front,
+1,mountain,Vlw4Clffr0I_550.npz,38,1.0,mountain,front,
+1,mountain,Vlw4Clffr0I_700.npz,38,1.0,mountain,side,
+2,mountain,lqsPvKklr5Q_9.npz,34,1.0,mountain,side,
+2,mountain,zK7Qzfpfqa0_17.npz,25,1.0,mountain,front,
+2,mountain,zK7Qzfpfqa0_39.npz,11,1.0,mountain,side,
+2,mountain,zK7Qzfpfqa0_49.npz,18,1.0,mountain,front,
+3,mountain,ReK4GIwDOcs_5.npz,26,1.0,mountain,front,
+4,mountain,t7hIDU6CAus_3.npz,94,1.0,mountain,front,CG avatar
+4,mountain,u2mP9RuCzso_10.npz,16,1.0,mountain,front,
+4,mountain,u2mP9RuCzso_181.npz,22,1.0,mountain,front,
+0,savasana,El0aBBU-odg_38.npz,50,1.0,savasana,side,
+1,savasana,Nfrx_1PbUPk_148.npz,82,1.0,savasana,side,
+1,savasana,Nfrx_1PbUPk_190.npz,98,1.0,savasana,side,
+1,savasana,vwjX_IfdzDM_480.npz,118,1.0,savasana,side,
+2,savasana,Hv5dNa_JqFs_920.npz,43,1.0,savasana,diag,outdoor
+3,savasana,LP0MFWv1pm4_210.npz,78,1.0,savasana,front,far camera
+3,savasana,LP0MFWv1pm4_400.npz,78,1.0,savasana,front,far camera
+3,savasana,LP0MFWv1pm4_600.npz,78,1.0,savasana,front,far camera
+4,savasana,EZ9PjlwdBW8_1225.npz,158,1.0,savasana,front,backlit silhouette
+0,sphinx,MZ59iv_IOaE_150.npz,98,1.0,sphinx,diag,
+0,sphinx,MZ59iv_IOaE_260.npz,98,1.0,sphinx,diag,
+0,sphinx,MZ59iv_IOaE_45.npz,98,1.0,sphinx,diag,far camera
+0,sphinx,yJnjJr34l8E_200.npz,98,1.0,sphinx,side,
+0,sphinx,yJnjJr34l8E_330.npz,98,1.0,sphinx,side,
+0,sphinx,yJnjJr34l8E_70.npz,98,1.0,sphinx,side,
+1,sphinx,tqmm_UyovSE_180.npz,98,1.0,sphinx,side,
+1,sphinx,tqmm_UyovSE_280.npz,98,1.0,sphinx,side,
+1,sphinx,tqmm_UyovSE_75.npz,98,1.0,sphinx,side,
+1,sphinx,vwjX_IfdzDM_68.npz,118,1.0,sphinx,side,
+2,sphinx,KWi1YgyxDaQ_4.npz,50,1.0,sphinx,side,
+2,sphinx,VFN_DnRSTtI_8.npz,19,1.0,sphinx,side,
+3,sphinx,Hv5dNa_JqFs_191.npz,22,1.0,sphinx,diag,outdoor
+3,sphinx,yvsgUzpMP1M_14.npz,58,1.0,sphinx,side,close framing
+4,sphinx,IBRU3eSUk50_196.npz,34,1.0,sphinx,side,
+4,sphinx,IBRU3eSUk50_66.npz,18,1.0,sphinx,side,cut-heavy video; single-person shot only
+4,sphinx,IBRU3eSUk50_92.npz,16,1.0,sphinx,side,
+4,sphinx,fdtbjDYXjvs_36.npz,50,1.0,sphinx,side,
+4,sphinx,fdtbjDYXjvs_8.npz,50,1.0,sphinx,side,
+0,tree,Iia1peCX-Fs_603.npz,34,1.0,tree,front,backlit
+0,tree,Iia1peCX-Fs_684.npz,34,1.0,tree,front,backlit; other side
+0,tree,u2mP9RuCzso_111.npz,94,1.0,tree,front,
+0,tree,u2mP9RuCzso_61.npz,62,1.0,tree,front,
+1,tree,GT99L7xHi2Y_361.npz,50,1.0,tree,front,foot on calf
+1,tree,TptsloulelU_161.npz,66,1.0,tree,front,
+1,tree,TptsloulelU_199.npz,22,1.0,tree,front,other side
+1,tree,TptsloulelU_89.npz,18,1.0,tree,front,
+2,tree,FWd2rVgWuew_121.npz,78,1.0,tree,front,
+2,tree,FWd2rVgWuew_283.npz,78,1.0,tree,front,other side
+2,tree,FWd2rVgWuew_331.npz,66,1.0,tree,front,other side
+2,tree,FWd2rVgWuew_73.npz,84,1.0,tree,front,
+2,tree,Km-vkKWmb9Y_221.npz,22,1.0,tree,front,
+2,tree,Km-vkKWmb9Y_277.npz,42,1.0,tree,front,other side
+3,tree,EOPaLeiry14_222.npz,23,1.0,tree,front,
+3,tree,EOPaLeiry14_305.npz,17,1.0,tree,front,
+3,tree,EOPaLeiry14_341.npz,14,1.0,tree,front,other side
+3,tree,ubc-5Fg7vmo_163.npz,22,1.0,tree,front,
+4,tree,ufUCgut3Opc_60.npz,12,1.0,tree,side,
+0,triangle,5O6GWCQgGaU_842.npz,30,1.0,triangle,front,12s sheet step
+0,triangle,Hv5dNa_JqFs_361.npz,35,1.0,triangle,front,outdoor
+0,triangle,Hv5dNa_JqFs_433.npz,63,1.0,triangle,front,outdoor; other side
+0,triangle,ReK4GIwDOcs_59.npz,146,1.0,triangle,front,
+1,triangle,-og6pkj_7LU_121.npz,64,1.0,triangle,front,other side
+1,triangle,-og6pkj_7LU_59.npz,84,1.0,triangle,front,
+1,triangle,8TM3Vz8KhOE_154.npz,34,1.0,triangle,front,
+1,triangle,8TM3Vz8KhOE_268.npz,62,1.0,triangle,front,other side
+2,triangle,QuJZ1nYQKuw_36.npz,27,1.0,triangle,front,
+2,triangle,SzJ6JvWaCoE_330.npz,37,1.0,triangle,diag,
+2,triangle,SzJ6JvWaCoE_444.npz,21,1.0,triangle,front,
+2,triangle,SzJ6JvWaCoE_483.npz,21,1.0,triangle,front,
+3,triangle,72Vl3ST4Vqs_123.npz,48,1.0,triangle,front,other side
+3,triangle,72Vl3ST4Vqs_71.npz,28,1.0,triangle,front,
+3,triangle,72Vl3ST4Vqs_99.npz,40,1.0,triangle,front,
+3,triangle,NmOnxIb-csg_219.npz,31,1.0,triangle,front,
+3,triangle,NmOnxIb-csg_336.npz,94,1.0,triangle,front,backlit
+4,triangle,S_uiwZqGSPw_1.npz,14,1.0,triangle,front,
+4,triangle,S_uiwZqGSPw_237.npz,16,1.0,triangle,front,
+4,triangle,S_uiwZqGSPw_281.npz,16,1.0,triangle,front,
+4,triangle,ZwRz88mBW0M_88.npz,20,1.0,triangle,front,
+0,warrior2,0L_IR7Qv3bM_6.npz,46,1.0,warrior2,diag,
+0,warrior2,0L_IR7Qv3bM_70.npz,22,1.0,warrior2,front,
+0,warrior2,6Ilf84T1wZA_13.npz,32,1.0,warrior2,front,
+0,warrior2,6Ilf84T1wZA_47.npz,24,1.0,warrior2,front,other side
+1,warrior2,8jxdtnniwno_15.npz,62,1.0,warrior2,diag,
+1,warrior2,JcGmr37Htw8_41.npz,23,1.0,warrior2,front,
+2,warrior2,Qrb-jkuDYkQ_104.npz,50,1.0,warrior2,front,other side
+2,warrior2,Qrb-jkuDYkQ_44.npz,50,1.0,warrior2,diag,
+2,warrior2,vgg5gM8idmI_19.npz,35,1.0,warrior2,front,
+2,warrior2,vgg5gM8idmI_53.npz,41,1.0,warrior2,front,other side
+3,warrior2,TTtFQm-u8y0_105.npz,34,1.0,warrior2,front,
+3,warrior2,TTtFQm-u8y0_138.npz,46,1.0,warrior2,front,
+3,warrior2,TTtFQm-u8y0_172.npz,94,1.0,warrior2,front,
+3,warrior2,TTtFQm-u8y0_242.npz,234,1.0,warrior2,front,other side

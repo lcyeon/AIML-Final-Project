@@ -1,0 +1,36 @@
+{
+  "run": "baseline",
+  "data": "data/dataset",
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_train": 7817,
+  "n_val": 2245,
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "best_epoch": 4,
+  "best_val_acc": 0.998218262806236,
+  "final_train_acc": 0.9993603684277856,
+  "final_val_acc": 0.9826280623608018,
+  "per_class_recall": {
+    "bridge": 0.9726027397260274,
+    "catcow": 1.0,
+    "child": 1.0,
+    "forward_fold": 1.0,
+    "mountain": 1.0,
+    "savasana": 1.0,
+    "sphinx": 1.0,
+    "tree": 1.0,
+    "triangle": 1.0,
+    "warrior2": 1.0
+  },
+  "top_confusions": [
+    {
+      "count": 4,
+      "true": "bridge",
+      "pred": "savasana"
+    }
+  ]
+}

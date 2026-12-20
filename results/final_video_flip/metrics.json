@@ -1,0 +1,41 @@
+{
+  "run": "final_video_flip",
+  "data": "data/dataset_final",
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_train": 15146,
+  "n_val": 2489,
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "best_epoch": 4,
+  "best_val_acc": 0.995580554439534,
+  "final_train_acc": 0.9990756635415291,
+  "final_val_acc": 0.9935717155484131,
+  "per_class_recall": {
+    "bridge": 1.0,
+    "catcow": 0.9880382775119617,
+    "child": 1.0,
+    "forward_fold": 1.0,
+    "mountain": 1.0,
+    "savasana": 1.0,
+    "sphinx": 1.0,
+    "tree": 0.9647058823529412,
+    "triangle": 1.0,
+    "warrior2": 1.0
+  },
+  "top_confusions": [
+    {
+      "count": 6,
+      "true": "tree",
+      "pred": "mountain"
+    },
+    {
+      "count": 5,
+      "true": "catcow",
+      "pred": "sphinx"
+    }
+  ]
+}

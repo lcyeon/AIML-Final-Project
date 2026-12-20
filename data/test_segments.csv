@@ -1,0 +1,24 @@
+video_id,cls,start,end,view,variant,note
+IMG_4937,mountain,5,16,front,,take1; arms slightly out
+IMG_4937,tree,18,28,front,,take1
+IMG_4937,warrior2,30,47,front,,take1
+IMG_4937,triangle,50,62,front,,take1
+IMG_4937,child,67,73,front,,take1; head toward camera (not in train)
+IMG_4937,child,79,85,side,,take1; head left
+IMG_4937,child,94,101,front,,take1; head toward camera (not in train)
+IMG_4937,forward_fold,112,119,side,,take1; head left
+IMG_4937,bridge,126,140,side,,take1; head right
+IMG_4937,savasana,141,150,side,,take1; head right
+IMG_4937,savasana,157,166,front,,take1; feet toward camera (1 train segment only)
+IMG_4937,sphinx,175,190,side,,take1; head right
+IMG_4937,catcow,191,203,side,,take1; head right
+IMG_4938,mountain,4,14,front,wide_stance,take2; feet wide + arms out until 11s; feet together 12-14s
+IMG_4938,tree,17,26,front,,take2
+IMG_4938,warrior2,29,38,front,,take2
+IMG_4938,triangle,40,46,front,,take2
+IMG_4938,child,54,61,side,,take2; head left
+IMG_4938,forward_fold,69,76,side,,take2; head left
+IMG_4938,bridge,84,94,side,,take2; head right (planned left but filmed same side as take1)
+IMG_4938,savasana,96,105,side,,take2; head right (planned left but filmed same side as take1)
+IMG_4938,sphinx,115,125,side,,take2; head right (planned left but filmed same side as take1)
+IMG_4938,catcow,134,142,side,,take2; head right (planned left but filmed same side as take1)

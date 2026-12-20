@@ -1,0 +1,56 @@
+{
+  "run": "split_channel",
+  "data": "data/dataset_channel",
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_train": 8093,
+  "n_val": 1969,
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "best_epoch": 17,
+  "best_val_acc": 0.9888268156424581,
+  "final_train_acc": 1.0,
+  "final_val_acc": 0.9807008633824277,
+  "per_class_recall": {
+    "bridge": 1.0,
+    "catcow": 1.0,
+    "child": 0.9512195121951219,
+    "forward_fold": 1.0,
+    "mountain": 0.9661016949152542,
+    "savasana": 1.0,
+    "sphinx": 1.0,
+    "tree": 0.9516129032258065,
+    "triangle": 0.9639175257731959,
+    "warrior2": 0.9982698961937716
+  },
+  "top_confusions": [
+    {
+      "count": 6,
+      "true": "triangle",
+      "pred": "sphinx"
+    },
+    {
+      "count": 6,
+      "true": "tree",
+      "pred": "mountain"
+    },
+    {
+      "count": 6,
+      "true": "child",
+      "pred": "catcow"
+    },
+    {
+      "count": 1,
+      "true": "warrior2",
+      "pred": "tree"
+    },
+    {
+      "count": 1,
+      "true": "triangle",
+      "pred": "mountain"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "run": "split_video",
+  "data": "data/dataset_video",
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_train": 7573,
+  "n_val": 2489,
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "best_epoch": 1,
+  "best_val_acc": 0.9296906388107674,
+  "final_train_acc": 1.0,
+  "final_val_acc": 0.8280433909200482,
+  "per_class_recall": {
+    "bridge": 0.5722543352601156,
+    "catcow": 0.9808612440191388,
+    "child": 1.0,
+    "forward_fold": 1.0,
+    "mountain": 1.0,
+    "savasana": 1.0,
+    "sphinx": 1.0,
+    "tree": 0.9647058823529412,
+    "triangle": 0.9248554913294798,
+    "warrior2": 1.0
+  },
+  "top_confusions": [
+    {
+      "count": 148,
+      "true": "bridge",
+      "pred": "savasana"
+    },
+    {
+      "count": 13,
+      "true": "triangle",
+      "pred": "warrior2"
+    },
+    {
+      "count": 6,
+      "true": "tree",
+      "pred": "mountain"
+    },
+    {
+      "count": 6,
+      "true": "catcow",
+      "pred": "sphinx"
+    },
+    {
+      "count": 2,
+      "true": "catcow",
+      "pred": "mountain"
+    }
+  ]
+}

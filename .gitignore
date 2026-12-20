@@ -1,0 +1,28 @@
+# 파이썬
+__pycache__/
+*.pyc
+.DS_Store
+
+# 영상 (저작권·얼굴) 과 영상 프레임 썸네일은 올리지 않음
+data/raw_videos/
+data/test_videos/
+data/contact_sheets/
+data/pilot/
+results/demo/
+
+# p2 가 만드는 데이터셋 (키포인트에서 다시 만들 수 있음, 각 200MB)
+data/dataset*/
+
+# 로그
+results/*.log
+data/extract_log*.txt
+
+# 이 프로젝트와 무관한 A3·실습 잔재
+data/MNIST/
+data/_a3_leftover/
+data/processed/
+data/output/
+scripts/p1_[1-6]_*.py
+scripts/ex2_mnist.py
+.vscode/
+report/

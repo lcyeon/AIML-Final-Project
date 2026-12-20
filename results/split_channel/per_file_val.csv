@@ -1,0 +1,34 @@
+cls,file,n_seq,acc,pred_major,conf_true,conf_pred,view,note
+triangle,S_uiwZqGSPw_1.npz,14,0.5,triangle,0.46683841943740845,0.9097586274147034,front,
+child,Hv5dNa_JqFs_697.npz,24,0.75,child,0.7504023909568787,0.99870365858078,diag,outdoor
+tree,Km-vkKWmb9Y_9.npz,38,0.8421052631578947,tree,0.8390213251113892,0.9968425631523132,front,
+mountain,EOPaLeiry14_201.npz,17,0.8823529411764706,mountain,0.9094322323799133,0.9690953493118286,front,
+warrior2,TTtFQm-u8y0_138.npz,46,0.9782608695652174,warrior2,0.9835668802261353,0.9946937561035156,front,
+bridge,Yt9pHiPShoc_34.npz,11,1.0,bridge,0.9999998211860657,0.9999998211860657,side,
+bridge,3BWikvkxnrw_100.npz,78,1.0,bridge,0.9999998211860657,0.9999998211860657,side,underwater
+bridge,3BWikvkxnrw_20.npz,78,1.0,bridge,0.9999998211860657,0.9999998211860657,side,underwater
+catcow,p_2r9fGOAr4_26.npz,26,1.0,catcow,0.9998874068260193,0.9998874068260193,side,arrow overlays
+catcow,qhdUMaLVrb0_140.npz,118,1.0,catcow,0.9999872446060181,0.9999872446060181,side,
+catcow,qhdUMaLVrb0_240.npz,118,1.0,catcow,0.9999944567680359,0.9999944567680359,side,
+catcow,qhdUMaLVrb0_40.npz,118,1.0,catcow,0.9999871253967285,0.9999871253967285,side,
+child,5O6GWCQgGaU_262.npz,23,1.0,child,0.9999999403953552,0.9999999403953552,diag,12s sheet step
+child,vVNhYP29DlU_157.npz,76,1.0,child,0.9987219572067261,0.9987219572067261,side,2 persons same pose
+forward_fold,8M2YYKJthd8_104.npz,38,1.0,forward_fold,0.9999964833259583,0.9999964833259583,side,
+forward_fold,8M2YYKJthd8_152.npz,62,1.0,forward_fold,0.999998927116394,0.999998927116394,side,
+mountain,Km-vkKWmb9Y_146.npz,42,1.0,mountain,0.9953242540359497,0.9953242540359497,front,
+savasana,vwjX_IfdzDM_480.npz,118,1.0,savasana,0.9728674292564392,0.9728674292564392,side,
+sphinx,IBRU3eSUk50_196.npz,34,1.0,sphinx,0.9999917149543762,0.9999917149543762,side,
+sphinx,IBRU3eSUk50_66.npz,18,1.0,sphinx,0.9967979788780212,0.9967979788780212,side,cut-heavy video; single-person shot only
+sphinx,IBRU3eSUk50_92.npz,16,1.0,sphinx,0.9999252557754517,0.9999252557754517,side,
+sphinx,yvsgUzpMP1M_14.npz,58,1.0,sphinx,0.9999979734420776,0.9999979734420776,side,close framing
+tree,Km-vkKWmb9Y_221.npz,22,1.0,tree,0.9999939203262329,0.9999939203262329,front,
+tree,Km-vkKWmb9Y_277.npz,42,1.0,tree,0.9999829530715942,0.9999829530715942,front,other side
+tree,ubc-5Fg7vmo_163.npz,22,1.0,tree,0.9993072748184204,0.9993072748184204,front,
+triangle,S_uiwZqGSPw_237.npz,16,1.0,triangle,0.9999898672103882,0.9999898672103882,front,
+triangle,S_uiwZqGSPw_281.npz,16,1.0,triangle,0.9999995231628418,0.9999995231628418,front,
+triangle,-og6pkj_7LU_121.npz,64,1.0,triangle,1.0,1.0,front,other side
+triangle,-og6pkj_7LU_59.npz,84,1.0,triangle,1.0,1.0,front,
+warrior2,RSbMmrHyjDM_29.npz,170,1.0,warrior2,0.9994900226593018,0.9994900226593018,front,
+warrior2,TTtFQm-u8y0_105.npz,34,1.0,warrior2,1.0,1.0,front,
+warrior2,TTtFQm-u8y0_172.npz,94,1.0,warrior2,1.0,1.0,front,
+warrior2,TTtFQm-u8y0_242.npz,234,1.0,warrior2,1.0,1.0,front,other side

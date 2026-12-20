@@ -1,0 +1,61 @@
+{
+  "model": "checkpoints/best_mlp_final_baseline_dropout.pth",
+  "n_segments": 23,
+  "n_windows": 408,
+  "window_acc": 0.8357843137254902,
+  "segment_major_acc": 0.782608695652174,
+  "per_class_recall": {
+    "bridge": 1.0,
+    "catcow": 1.0,
+    "child": 0.34782608695652173,
+    "forward_fold": 1.0,
+    "mountain": 0.6,
+    "savasana": 0.7727272727272727,
+    "sphinx": 1.0,
+    "tree": 0.8611111111111112,
+    "triangle": 0.9411764705882353,
+    "warrior2": 0.92
+  },
+  "top_confusions": [
+    {
+      "count": 19,
+      "true": "child",
+      "pred": "catcow"
+    },
+    {
+      "count": 16,
+      "true": "mountain",
+      "pred": "tree"
+    },
+    {
+      "count": 11,
+      "true": "child",
+      "pred": "forward_fold"
+    },
+    {
+      "count": 6,
+      "true": "savasana",
+      "pred": "warrior2"
+    },
+    {
+      "count": 5,
+      "true": "tree",
+      "pred": "mountain"
+    },
+    {
+      "count": 4,
+      "true": "warrior2",
+      "pred": "mountain"
+    },
+    {
+      "count": 3,
+      "true": "savasana",
+      "pred": "triangle"
+    },
+    {
+      "count": 2,
+      "true": "triangle",
+      "pred": "warrior2"
+    }
+  ]
+}

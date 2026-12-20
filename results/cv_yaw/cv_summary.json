@@ -1,0 +1,74 @@
+{
+  "run": "cv_yaw",
+  "group": "video",
+  "folds": 5,
+  "norm": "yaw",
+  "flip": false,
+  "epochs": 30,
+  "input_shape": [
+    30,
+    99
+  ],
+  "n_files": 165,
+  "last_acc_mean": 0.963686591141691,
+  "last_acc_std": 0.026051523654619605,
+  "best_acc_mean": 0.9974108448350888,
+  "best_acc_std": 0.002395241432487857,
+  "pooled_acc_last": 0.9631286026634864,
+  "pooled_acc_best": 0.9970184853905785,
+  "per_class_recall": {
+    "bridge": 0.9142280524722503,
+    "catcow": 0.9973614775725593,
+    "child": 0.9092645654250239,
+    "forward_fold": 1.0,
+    "mountain": 0.720703125,
+    "savasana": 0.9912875121006777,
+    "sphinx": 0.9963316214233309,
+    "tree": 0.9840182648401826,
+    "triangle": 0.9967776584317938,
+    "warrior2": 0.9865005192107996
+  },
+  "top_confusions": [
+    {
+      "count": 85,
+      "true": "bridge",
+      "pred": "savasana"
+    },
+    {
+      "count": 80,
+      "true": "mountain",
+      "pred": "catcow"
+    },
+    {
+      "count": 79,
+      "true": "child",
+      "pred": "sphinx"
+    },
+    {
+      "count": 63,
+      "true": "mountain",
+      "pred": "tree"
+    },
+    {
+      "count": 13,
+      "true": "child",
+      "pred": "catcow"
+    },
+    {
+      "count": 10,
+      "true": "warrior2",
+      "pred": "triangle"
+    },
+    {
+      "count": 9,
+      "true": "savasana",
+      "pred": "triangle"
+    },
+    {
+      "count": 7,
+      "true": "tree",
+      "pred": "mountain"
+    }
+  ],
+  "files_below_half": 7
+}
